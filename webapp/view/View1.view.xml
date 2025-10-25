@@ -1,0 +1,228 @@
+<mvc:View
+    controllerName="com.demo.b70sapui52.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:l="sap.ui.layout">
+    <Page
+        id="page"
+        title="Im View1">
+        <content>
+            <Panel
+                headerText="Employee Details"
+                expandable="true"
+                expanded="true"
+                id="idEmpDetails">
+                <l:Grid
+                    defaultSpan="L6 M6"
+                    vSpacing="0"
+                    id="idEmpDetails_grid">
+                    <l:content>
+                        <Label
+                            text="Employee ID"
+                            class="sapUiTinyMarginTop"
+                            id="idEmpDetails_label1" />
+                        <Input id="idEmpDetails_Ip1" />
+                        <Label
+                            text="Employee Name"
+                            class="sapUiTinyMarginTop"
+                            id="idEmpDetails_label2" />
+                        <Input id="idEmpDetails_Ip2" />
+                        <Label
+                            text="Employee Designation"
+                            class="sapUiTinyMarginTop"
+                            id="idEmpDetails_label3" />
+                        <Input id="idEmpDetails_Ip3" />
+                        <Label
+                            text="Employee Skill"
+                            class="sapUiTinyMarginTop"
+                            id="idEmpDetails_label4" />
+                        <Input id="idEmpDetails_Ip4" />
+                        <Label
+                            text="Employee Email ID"
+                            class="sapUiTinyMarginTop"
+                            id="idEmpDetails_label5" />
+                        <Input id="idEmpDetails_Ip5" />
+                        <Label
+                            text="Employee Phone No."
+                            class="sapUiTinyMarginTop"
+                            id="idEmpDetails_label6" />
+                        <Input id="idEmpDetails_Ip6" />
+                    </l:content>
+                </l:Grid>
+            </Panel>
+            <!-- <><<><><><><><><><><><><><><><><><><><><><><><><><><>< -->
+            <Panel
+                headerText="Family Details"
+                expandable="true"
+                id="idFamDetails" >
+                <l:Grid
+                    defaultSpan="L3 M3"
+                    vSpacing="0"
+                    id="idFamDetails_grid">
+                    <l:content>
+                        <Label
+                            text="Employee ID"
+                            class="sapUiTinyMarginTop"
+                            id="idFamDetails_label1" />
+                        <Input id="idFamDetails_Ip1" />
+                        <Label
+                            text="Employee Name"
+                            class="sapUiTinyMarginTop"
+                            id="idFamDetails_label2" />
+                        <Input id="idFamDetails_Ip2" />
+                        <Label
+                            text="Employee Designation"
+                            class="sapUiTinyMarginTop"
+                            id="idFamDetails_label3" />
+                        <Input id="idFamDetails_Ip3" />
+                        <Label
+                            text="Employee Skill"
+                            class="sapUiTinyMarginTop"
+                            id="idFamDetails_label4" />
+                        <Input id="idFamDetails_Ip4" />
+                        <Label
+                            text="Employee Email ID"
+                            class="sapUiTinyMarginTop"
+                            id="idFamDetails_label5" />
+                        <Input id="idFamDetails_Ip5" />
+                        <Label
+                            text="Employee Phone No."
+                            class="sapUiTinyMarginTop"
+                            id="idFamDetails_label6" />
+                        <Input id="idFamDetails_Ip6" />
+                    </l:content>
+                </l:Grid>
+            </Panel>
+            <!-- <><<><><><><><><><><><><><><><><><><><><><><><><><><>< -->
+            <Panel
+                headerText="personal Details"
+                expandable="true"
+                id="idPerDetails" >
+                <l:Grid
+                    defaultSpan="L2 M2"
+                    vSpacing="0"
+                    id="idPerDetails_grid" >
+                    <l:content>
+                        <Label
+                            text="Employee ID"
+                            class="sapUiTinyMarginTop"
+                            id="idPerDetails_label1"  />
+                        <Input id="idPerDetails_Ip1" />
+                        <Label
+                            text="Employee Name"
+                            class="sapUiTinyMarginTop"
+                            id="idPerDetails_label2"  />
+                        <Input id="idPerDetails_Ip2" />
+                        <Label
+                            text="Employee Designation"
+                            class="sapUiTinyMarginTop"
+                            id="idPerDetails_label3" />
+                        <Input id="idPerDetails_Ip3" />
+                        <Label
+                            text="Employee Skill"
+                            class="sapUiTinyMarginTop"
+                            id="idPerDetails_label4" />
+                        <Input id="idPerDetails_Ip4" />
+                        <Label
+                            text="Employee Email ID"
+                            class="sapUiTinyMarginTop"
+                            id="idPerDetails_label5" />
+                        <Input id="idPerDetails_Ip5" />
+                        <Label
+                            text="Employee Phone No."
+                            class="sapUiTinyMarginTop"
+                            id="idPerDetails_label6"  />
+                        <Input id="idPerDetails_Ip6" />
+                    </l:content>
+                </l:Grid>
+            </Panel>
+<!-- <><<><><><><><><><><><><><><><><><><><><><><><><><><>< -->
+            <Panel
+                headerText="zig Zag Pattern"
+                expandable="true"
+                id="idZigZag"  >
+                <l:Grid
+                    vSpacing="0"
+                    id="idZigZag_grid"  >
+                    <l:content>
+                        <Label
+                            text="Employee Name"
+                            class="sapUiTinyMarginTop"
+                            id="idZigZag_label1"  >
+                            <layoutData>
+                                <l:GridData
+                                    span="L3 M3"
+                                    id="GridData1" />
+                            </layoutData>
+                        </Label>
+
+                        <Input id="idZigZag_Ip1">
+                            <layoutData>
+                                <l:GridData
+                                    span="L9 M9"
+                                    id="GridData2"   />
+                            </layoutData>
+                        </Input>
+
+                        <Label
+                            text="Employee Skill"
+                            class="sapUiTinyMarginTop"
+                            id="idZigZag_label2" >
+                            <layoutData>
+                                <l:GridData
+                                    span="L3 M3"
+                                    id="GridData3" />
+                            </layoutData>
+                        </Label>
+
+                        <Input id="idZigZag_Ip2">
+                            <layoutData>
+                                <l:GridData
+                                    span="L3 M3"
+                                    id="GridData4" />
+                            </layoutData>
+                        </Input>
+
+                        <Label
+                            text="Employee Designation"
+                            class="sapUiTinyMarginTop"
+                            id="idZigZag_label3" >
+                            <layoutData>
+                                <l:GridData
+                                    span="L3 M3"
+                                    id="GridData5" />
+                            </layoutData>
+                        </Label>
+
+                        <Input id="idZigZag_Ip3">
+                            <layoutData>
+                                <l:GridData
+                                    span="L3 M3"
+                                    id="GridData6"  />
+                            </layoutData>
+                        </Input>
+
+                        <Label
+                            text="Employee Address"
+                            class="sapUiTinyMarginTop"
+                            id="idZigZag_label4" >
+                            <layoutData>
+                                <l:GridData
+                                    span="L3 M3"
+                                    id="GridData7" />
+                            </layoutData>
+                        </Label>
+
+                        <Input id="idZigZag_Ip4">
+                            <layoutData>
+                                <l:GridData
+                                    span="L9 M9"
+                                    id="GridData8" />
+                            </layoutData>
+                        </Input>
+                    </l:content>
+                </l:Grid>
+            </Panel>
+        </content>
+    </Page>
+</mvc:View>
